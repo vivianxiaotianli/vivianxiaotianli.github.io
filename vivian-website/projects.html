@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Vivian Xiaotian Li</title>
+  <meta name="description" content="Vivian Xiaotian Li — human-centered AI researcher and PhD candidate in Informatics at Penn State.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Vivian Xiaotian Li</a>
+    <button class="menu-btn" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links"><li><a href="index.html">About</a></li><li><a href="publications.html">Publications</a></li><li><a href="projects.html" class="active">Projects</a></li></ul>
+  </div>
+</header>
+<main>
+
+<h1>Projects</h1>
+<p class="lead">Selected work on how people use, evaluate, and rely on AI and data-driven tools.</p>
+
+<h2>Featured work</h2>
+<div class="pcard" id="llm-eval">
+  <div>
+    <h3>How far can AI judgments be trusted?</h3>
+    <p>Compared a large language model's assessments of real-world documents with human raters' judgments, and modeled what shapes how those documents are perceived.</p>
+    <div class="ptags"><span>AI evaluation</span><span>Large language models</span><span>Statistical modeling</span></div>
+    <p class="plink"><a href="publications.html">IEEE EDUCON 2026 &rarr;</a></p>
+  </div>
+</div>
+<div class="pcard" id="inclusight">
+  <div>
+    <h3>Designing AI feedback people can act on</h3>
+    <p>Designed and tested IncluSight, a prototype that turns AI analysis into interactive visual feedback, through two rounds of user studies on how people interpret AI feedback on their own work and what organizations need to adopt it.</p>
+    <div class="ptags"><span>Human-AI interaction</span><span>Prototyping</span><span>User studies</span></div>
+    <p class="plink">Manuscript under review</p>
+  </div>
+</div>
+<div class="pcard" id="privacy">
+  <div>
+    <h3>Weighing usefulness against privacy</h3>
+    <p>Measured how people balance the benefits of data-driven tools against privacy concerns across realistic scenarios, and translated the results into adoption recommendations.</p>
+    <div class="ptags"><span>Survey research</span><span>Statistical modeling</span><span>Privacy</span></div>
+    <p class="plink"><a href="https://doi.org/10.1145/3491140.3528271" target="_blank" rel="noopener">ACM Learning @ Scale 2022 &rarr;</a></p>
+  </div>
+</div>
+
+<h2>Collaborations</h2>
+<div class="pcard" id="codesign">
+  <div>
+    <h3>Technology for closeness in co-parenting<span class="role">Co-author</span></h3>
+    <p>Co-design sessions with new-parent couples to envision how technology could support collaboration and closeness.</p>
+    <div class="ptags"><span>Co-design</span><span>Qualitative research</span></div>
+    <p class="plink"><a href="https://arxiv.org/abs/2505.22428" target="_blank" rel="noopener">ACM DIS 2025 &rarr;</a></p>
+  </div>
+</div>
+
+<h2>Current research</h2>
+<p>I am studying how people check and decide whether to trust AI-generated information in their own projects, and how well automated AI evaluation matches human judgment of real conversations with AI.</p>
+</main>
+<footer>&copy; <span id="yr"></span> Vivian Xiaotian Li. Last updated December 2026.</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
